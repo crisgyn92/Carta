@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta</title>
+  <style>
+    body {
+      background-image: url('https://www.transparenttextures.com/patterns/old-paper.png');
+      background-color: #fdf6e3; /* cor de base */
+      font-family: "Georgia", serif;
+      margin: 50px;
+      padding: 40px;
+      border: 2px solid #ccc;
+      max-width: 600px;
+      line-height: 1.6;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    h1 {
+      text-align: center;
+      font-family: "Times New Roman", serif;
+    }
+    .assinatura {
+      margin-top: 50px;
+      text-align: right;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <h1>Minha Carta</h1>
+  <p>Querido amigo,</p>
+  <p>
+    Espero que esta mensagem o encontre bem. Escrevo para compartilhar algumas palavras
+    que vêm do coração, como se estivéssemos trocando cartas antigas.
+  </p>
+  <p>
+    A textura de papel antigo dá um charme especial, trazendo a sensação de uma carta
+    manuscrita.
+  </p>
+  <div class="assinatura">
+    Com carinho,<br>
+    Cristiano
+  </div>
+</body>
+</html>
